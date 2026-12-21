@@ -35,3 +35,22 @@ flowchart LR
 The application is maintained in a private repository to protect its source and operational data. This public repository is a portfolio overview, not a hosted production instance.
 
 [Developer profile](https://github.com/Union778)
+
+
+## Interface screenshots
+
+Actual application UI running locally with demonstration data. No production records are shown.
+
+### Dashboard
+
+<img width="1905" height="890" alt="clipboard" src="https://github.com/user-attachments/assets/379e2641-42aa-4030-b9a6-a9cc93f4ffef" />
+
+
+### Task detail
+
+<img width="1920" height="897" alt="clipboard" src="https://github.com/user-attachments/assets/1fefc263-f25e-4a00-8731-86561ae47ba8" />
+
+
+### Sign-in screen
+
+<img width="1920" height="897" alt="clipboard" src="https://github.com/user-attachments/assets/6cf1caa9-19f1-4841-9a37-040f5df23f3b" />
