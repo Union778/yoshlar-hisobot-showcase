@@ -4,6 +4,17 @@
 
 Yoshlar Hisobot is designed for teams coordinating youth programs, assignments and activity reporting. The application connects a bilingual React interface to a PHP/MySQL API.
 
+## Live demo
+
+[Open the deployed demo](https://yh.13.237.251.112.sslip.io/)
+
+| Role | Email | Password |
+| --- | --- | --- |
+| Manager | `manager@demo.example` | `YhDemo!2026` |
+| Staff | `staff@demo.example` | `YhDemo!2026` |
+
+The AWS-hosted demonstration uses synthetic records and an isolated MariaDB database. Registration, sensitive administrative changes, uploads, and external integrations are restricted for public viewers.
+
 ## Product scope
 
 | Module | Functionality |
@@ -32,7 +43,7 @@ flowchart LR
 - Reusable UI components and multilingual interface
 - TypeScript checks, automated unit tests and production build
 
-The application is maintained in a private repository to protect its source and operational data. This public repository is a portfolio overview, not a hosted production instance.
+The application is maintained in a private repository to protect its source and operational data. This public repository is a portfolio overview; the linked demo is not a production instance.
 
 [Developer profile](https://github.com/Union778)
 
